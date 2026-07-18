@@ -1,0 +1,24 @@
+﻿@model IEnumerable<userFormApp.Models.User>
+
+<h2>Registered Users</h2>
+
+<table border="1">
+
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Age</th>
+    </tr>
+
+@foreach(var user in Model)
+{
+    <tr>
+        <td>@user.FullName</td>
+        <td>@user.Email</td>
+        <td>@user.Phone</td>
+        <td>@user.Age</td>
+    </tr>
+}
+
+</table>
