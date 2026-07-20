@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MyFormApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+726e8e93b97389729ab9987c800c25e50ac786cf")]
 [assembly: System.Reflection.AssemblyProductAttribute("MyFormApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MyFormApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
